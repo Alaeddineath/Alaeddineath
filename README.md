@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Alaeddine Atamna, tagged PERSON. Under it: AI engineer tagged ROLE, web and mobile apps tagged BUILDS, Oran tagged LOC">
+  <img src="assets/signature-light.svg" width="100%" alt="Alaeddine Atamna. Under it: AI engineer tagged ROLE, web and mobile apps tagged BUILDS, Oran tagged LOC">
 </picture>
 
 # Language AI, and the apps around it.
